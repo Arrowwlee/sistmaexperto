@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Experto de Ciberseguridad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔒 Sistema Experto de Ciberseguridad</h1>
+            <p>Obtén recomendaciones personalizadas para mejorar tu seguridad digital</p>
+        </header>
+
+        <main>
+            <section class="questionnaire-section">
+                <h2>Cuestionario de Diagnóstico</h2>
+                <form id="securityForm">
+                    <div class="question-group">
+                        <h3>1. ¿Utilizas contraseñas fuertes?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="passwords" value="weak" required>
+                                Débiles (números o letras solamente)
+                            </label>
+                            <label>
+                                <input type="radio" name="passwords" value="medium">
+                                Moderadas (letras y números)
+                            </label>
+                            <label>
+                                <input type="radio" name="passwords" value="strong">
+                                Fuertes (letras, números y símbolos especiales)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>2. ¿Utilizas autenticación de dos factores (2FA)?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="twoFactor" value="no" required>
+                                No utilizo 2FA
+                            </label>
+                            <label>
+                                <input type="radio" name="twoFactor" value="some">
+                                Solo en algunas cuentas
+                            </label>
+                            <label>
+                                <input type="radio" name="twoFactor" value="all">
+                                Sí, en todas las cuentas importantes
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>3. ¿Actualizas regularmente tu software y sistema operativo?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="updates" value="never" required>
+                                Nunca actualizo
+                            </label>
+                            <label>
+                                <input type="radio" name="updates" value="sometimes">
+                                A veces
+                            </label>
+                            <label>
+                                <input type="radio" name="updates" value="always">
+                                Siempre que se solicita
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>4. ¿Utilizas una VPN en redes WiFi públicas?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="vpn" value="no" required>
+                                No utilizo VPN
+                            </label>
+                            <label>
+                                <input type="radio" name="vpn" value="sometimes">
+                                Solo a veces
+                            </label>
+                            <label>
+                                <input type="radio" name="vpn" value="always">
+                                Siempre que uso WiFi público
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>5. ¿Tienes antivirus o antimalware instalado?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="antivirus" value="none" required>
+                                No tengo protección
+                            </label>
+                            <label>
+                                <input type="radio" name="antivirus" value="basic">
+                                Tengo protección básica
+                            </label>
+                            <label>
+                                <input type="radio" name="antivirus" value="advanced">
+                                Tengo protección avanzada y actualizada
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>6. ¿Verificas la legitimidad antes de hacer clic en enlaces sospechosos?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="phishing" value="no" required>
+                                No, hago clic directamente
+                            </label>
+                            <label>
+                                <input type="radio" name="phishing" value="sometimes">
+                                A veces verifico
+                            </label>
+                            <label>
+                                <input type="radio" name="phishing" value="always">
+                                Siempre verifico antes de hacer clic
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>7. ¿Realizas copias de seguridad (backups) de tus datos?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="backup" value="no" required>
+                                No realizo backups
+                            </label>
+                            <label>
+                                <input type="radio" name="backup" value="occasionally">
+                                Ocasionalmente
+                            </label>
+                            <label>
+                                <input type="radio" name="backup" value="regular">
+                                Regularmente (semanal o mensual)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>8. ¿Proteges tu privacidad en redes sociales?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="socialMedia" value="exposed" required>
+                                Comparto todo públicamente
+                            </label>
+                            <label>
+                                <input type="radio" name="socialMedia" value="partial">
+                                Ajustes de privacidad parciales
+                            </label>
+                            <label>
+                                <input type="radio" name="socialMedia" value="protected">
+                                Perfil privado y datos limitados
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>9. ¿Verificas los permisos de las aplicaciones antes de instalar?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="appPermissions" value="no" required>
+                                No verifico permisos
+                            </label>
+                            <label>
+                                <input type="radio" name="appPermissions" value="sometimes">
+                                A veces verifico
+                            </label>
+                            <label>
+                                <input type="radio" name="appPermissions" value="always">
+                                Siempre verifico antes de instalar
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <h3>10. ¿Cambias tus contraseñas regularmente?</h3>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="passwordChange" value="never" required>
+                                Nunca las cambio
+                            </label>
+                            <label>
+                                <input type="radio" name="passwordChange" value="yearly">
+                                Una vez al año
+                            </label>
+                            <label>
+                                <input type="radio" name="passwordChange" value="quarterly">
+                                Cada 3-6 meses
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Obtener Recomendaciones</button>
+                </form>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>📊 Resultados de tu Evaluación</h2>
+                
+                <div class="score-card">
+                    <div class="score-circle">
+                        <span id="riskScore">0</span>%
+                    </div>
+                    <p id="riskLevel">Nivel de riesgo</p>
+                </div>
+
+                <div class="recommendations" id="recommendations"></div>
+
+                <button type="button" class="btn-reset" onclick="resetForm()">Hacer Otra Evaluación</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sistema Experto de Ciberseguridad - Proyecto Educativo</p>
+            <p class="credits">Programa creado por <strong>Isaac Lee</strong>, <strong>Maileen Machado</strong> y <strong>Reynaldo Sánchez</strong></p>
+        </footer>
+    </div>
+
+    <script src="rules.js"></script>
+    <script src="expert-system.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+main {
+    padding: 40px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 10px;
+}
+
+.question-group {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+.question-group h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.options label:hover {
+    background-color: #e9ecef;
+}
+
+.options input[type="radio"] {
+    margin-right: 12px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: #667eea;
+}
+
+.options input[type="radio"]:checked + label {
+    background-color: #e7f0ff;
+    font-weight: 500;
+}
+
+.btn-submit, .btn-reset {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.btn-submit:hover, .btn-reset:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-submit:active, .btn-reset:active {
+    transform: translateY(0);
+}
+
+.results-section {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.score-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.score-circle {
+    font-size: 3.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: inline-block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#riskLevel {
+    font-size: 1.5em;
+    margin-top: 15px;
+}
+
+.recommendations {
+    display: grid;
+    gap: 20px;
+}
+
+.recommendation-card {
+    background-color: #f8f9fa;
+    border-left: 4px solid;
+    padding: 20px;
+    border-radius: 8px;
+    animation: slideIn 0.5s ease-out;
+}
+
+.recommendation-card.critical {
+    border-left-color: #dc3545;
+    background-color: #fff5f5;
+}
+
+.recommendation-card.high {
+    border-left-color: #fd7e14;
+    background-color: #fff8f0;
+}
+
+.recommendation-card.medium {
+    border-left-color: #ffc107;
+    background-color: #fffbf0;
+}
+
+.recommendation-card.low {
+    border-left-color: #28a745;
+    background-color: #f0fff4;
+}
+
+.recommendation-card h4 {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.recommendation-card.critical h4 {
+    color: #dc3545;
+}
+
+.recommendation-card.high h4 {
+    color: #fd7e14;
+}
+
+.recommendation-card.medium h4 {
+    color: #ffc107;
+}
+
+.recommendation-card.low h4 {
+    color: #28a745;
+}
+
+.recommendation-card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.recommendation-card ul {
+    margin-left: 20px;
+    color: #666;
+}
+
+.recommendation-card li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #e9ecef;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.95em;
+}
+
+footer .credits {
+    font-size: 0.9em;
+    color: #999;
+    font-style: italic;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+}
+
+footer .credits strong {
+    color: #667eea;
+    font-style: normal;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .score-circle {
+        width: 120px;
+        height: 120px;
+        font-size: 2.5em;
+    }
+}
